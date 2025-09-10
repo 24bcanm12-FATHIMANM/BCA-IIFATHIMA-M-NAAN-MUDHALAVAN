@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>M. Fathima — Software Developer</title>
+  <meta name="description" content="Digital portfolio of M. Fathima — Software Developer. Projects, skills, contact." />
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#98a0b3; --accent:#7cdbd5; --glass: rgba(255,255,255,0.03);
+      --radius:14px; --maxw:1100px;
+      color-scheme: dark;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#041024 0%, var(--bg) 100%);color:#e6eef6}
+    .container{max-width:var(--maxw);margin:32px auto;padding:28px}
+
+    header{display:flex;gap:20px;align-items:center;margin-bottom:28px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .avatar{width:72px;height:72px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#6fb3ff);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#04202a;box-shadow:0 8px 30px rgba(0,0,0,0.6)}
+    h1{margin:0;font-size:22px}
+    .sub{color:var(--muted);font-size:13px}
+
+    nav{margin-left:auto;display:flex;gap:12px}
+    nav a{color:var(--muted);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:10px}
+    nav a:hover{background:var(--glass);color:#fff}
+
+    main{display:grid;grid-template-columns:1fr 360px;gap:24px}
+    @media(max-width:980px){main{grid-template-columns:1fr}nav{display:none}.container{padding:18px}}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:20px;border-radius:var(--radius);box-shadow:0 6px 30px rgba(2,6,23,0.6);}
+
+    /* Hero */
+    .hero{display:flex;flex-direction:column;gap:8px}
+    .hero p{margin:0;color:var(--muted)}
+    .cta{margin-top:12px;display:flex;gap:10px}
+    .btn{background:linear-gradient(90deg,var(--accent),#64b5ff);border:none;padding:10px 14px;border-radius:12px;font-weight:600;cursor:pointer;color:#01262b}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--accent)}
+
+    /* Projects */
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    @media(max-width:640px){.projects{grid-template-columns:1fr}}
+    .proj{padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.02)}
+    .proj h3{margin:0 0 6px 0}
+    .proj p{margin:0;color:var(--muted);font-size:13px}
+    .tags{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+    .tag{font-size:12px;padding:6px 8px;border-radius:8px;background:rgba(255,255,255,0.03);color:var(--muted)}
+
+    /* Sidebar */
+    aside .section{margin-bottom:18px}
+    .skill{display:flex;align-items:center;justify-content:space-between;font-size:13px;margin-bottom:8px}
+    .meter{height:8px;background:rgba(255,255,255,0.04);border-radius:999px;overflow:hidden}
+    .meter > i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#77c3ff);}
+
+    /* Contact */
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:10px;border-radius:10px;color:inherit;font-size:14px}
+    textarea{min-height:120px;resize:vertical}
+    footer{margin-top:20px;color:var(--muted);font-size:13px;text-align:center}
+
+    /* small touches */
+    .small{font-size:13px;color:var(--muted)}
+    a.external{color:var(--accent);text-decoration:none}
+    .proj-thumb{height:120px;border-radius:10px;background:linear-gradient(135deg,#06202a,#05224b);display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:700}
+
+    /* simple animations */
+    .fade-up{opacity:0;transform:translateY(8px);animation:fadeUp .6s ease forwards}
+    @keyframes fadeUp{to{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">MF</div>
+        <div>
+          <h1>M. Fathima</h1>
+          <div class="sub">Software Developer — Frontend &amp; Full‑Stack</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <div class="card hero fade-up">
+          <p class="small">Hello — I'm</p>
+          <h2 style="margin-top:6px;margin-bottom:6px">M. Fathima</h2>
+          <p>I'm a software developer focused on building beautiful, accessible web apps and useful developer tools. I enjoy working across the stack and turning ideas into products.</p>
+          <div class="cta">
+            <button class="btn" onclick="scrollToSection('projects')">See projects</button>
+            <a class="btn ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <div id="projects" class="card" style="margin-top:18px">
+          <h3 style="margin-top:0">Selected projects</h3>
+          <div class="projects">
+            <article class="proj">
+              <div class="proj-thumb">Taskly</div>
+              <h3>Taskly — Task manager</h3>
+              <p>A collaborative task board with realtime syncing, drag &amp; drop, and lightweight automation.</p>
+              <div class="tags"><span class="tag">React</span><span class="tag">Socket.io</span><span class="tag">Node</span></div>
+            </article>
+
+            <article class="proj">
+              <div class="proj-thumb">Shop</div>
+              <h3>ShopWave — E‑commerce POC</h3>
+              <p>Headless e‑commerce demo integrating Stripe checkout and a serverless product API.</p>
+              <div class="tags"><span class="tag">Next.js</span><span class="tag">Stripe</span><span class="tag">Vercel</span></div>
+            </article>
+
+            <article class="proj">
+              <div class="proj-thumb">Chart</div>
+              <h3>Insight — Mini analytics</h3>
+              <p>Small analytics dashboard with custom charts, CSV import & basic anomaly detection.</p>
+              <div class="tags"><span class="tag">D3</span><span class="tag">Python</span><span class="tag">Flask</span></div>
+            </article>
+
+            <article class="proj">
+              <div class="proj-thumb">UI</div>
+              <h3>UI Kit — Component library</h3>
+              <p>Reusable component library with accessible primitives and theming support.</p>
+              <div class="tags"><span class="tag">CSS</span><span class="tag">Storybook</span><span class="tag">Accessibility</span></div>
+            </article>
+
+          </div>
+        </div>
+
+        <div id="about" class="card" style="margin-top:18px">
+          <h3 style="margin-top:0">About</h3>
+          <p class="small">I'm a developer who loves shipping intuitive UI and reliable backend services. I care about developer experience, accessibility, and clean design. When I'm not coding you'll find me reading, sketching interfaces, or exploring new JS APIs.</p>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card section">
+          <h4 style="margin-top:0">Contact</h4>
+          <p class="small">Email: <a class="external" href="mailto:mfathima@example.com">mfathima@example.com</a></p>
+          <p class="small">Location: India</p>
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <a class="btn" href="#contact">Message</a>
+            <a class="btn ghost" href="#" onclick="downloadResume()">Download CV</a>
+          </div>
+        </div>
+
+        <div id="skills" class="card section">
+          <h4 style="margin-top:0">Skills</h4>
+          <div class="skill"><span>JavaScript / TypeScript</span><div style="width:110px"><div class="meter"><i style="width:92%"></i></div></div></div>
+          <div class="skill"><span>React / Next.js</span><div style="width:110px"><div class="meter"><i style="width:88%"></i></div></div></div>
+          <div class="skill"><span>Node / APIs</span><div style="width:110px"><div class="meter"><i style="width:82%"></i></div></div></div>
+          <div class="skill"><span>Design & Accessibility</span><div style="width:110px"><div class="meter"><i style="width:76%"></i></div></div></div>
+        </div>
+
+        <div class="card section">
+          <h4 style="margin-top:0">Quick links</h4>
+          <div class="small"><a class="external" href="#">GitHub</a> · <a class="external" href="#">LinkedIn</a> · <a class="external" href="#">Portfolio (full)</a></div>
+        </div>
+      </aside>
+    </main>
+
+    <section id="contact" class="card" style="margin-top:22px">
+      <h3 style="margin-top:0">Get in touch</h3>
+      <form onsubmit="handleSubmit(event)">
+        <input id="name" placeholder="Your name" required />
+        <input id="email" placeholder="Your email" type="email" required />
+        <textarea id="message" placeholder="Message" required></textarea>
+        <div style="display:flex;gap:8px">
+          <button type="submit" class="btn">Send message</button>
+          <button type="button" class="btn ghost" onclick="copyEmail()">Copy email</button>
+        </div>
+      </form>
+    </section>
+
+    <footer class="small">© <span id="year"></span> M. Fathima — Built with ❤️</footer>
+  </div>
+
+  <script>
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function scrollToSection(id){document.getElementById(id)?.scrollIntoView({behavior:'smooth',block:'start'})}
+
+    function handleSubmit(e){e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const message=document.getElementById('message').value.trim();
+      if(!name||!email||!message){alert('Please fill the form.');return}
+      // For a demo this opens mail client — replace with your API endpoint in production
+      const subject = encodeURIComponent('Website contact from '+name);
+      const body = encodeURIComponent(message+"\\n\\n— "+name+" ("+email+")");
+      window.location.href = `mailto:mfathima@example.com?subject=${subject}&body=${body}`;
+    }
+
+    function copyEmail(){navigator.clipboard?.writeText('mfathima@example.com').then(()=>alert('Email copied to clipboard'))}
+
+    function downloadResume(){
+      // creates a simple text resume on the fly — replace with real resume file link
+      const blob = new Blob([
+        'M. Fathima\\nSoftware Developer\\n\\nSummary:\\nExperienced software developer...'
+      ],{type:'text/plain'});
+      const url = URL.createObjectURL(blob);
+      const a=document.createElement('a');a.href=url;a.download='M_Fathima_Resume.txt';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+    }
+
+    // accessibility: reduce motion
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      document.querySelectorAll('.fade-up').forEach(e=>{e.style.animation='none';e.style.opacity=1; e.style.transform='none'})
+    }
+  </script>
+</body>
+</html>
